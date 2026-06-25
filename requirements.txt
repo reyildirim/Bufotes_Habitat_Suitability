@@ -1,0 +1,3 @@
+# ArcPy is provided by ArcGIS Pro and is not installable from PyPI.
+# Run the workflow with the ArcGIS Pro Python environment:
+#   propy Bufotes.py

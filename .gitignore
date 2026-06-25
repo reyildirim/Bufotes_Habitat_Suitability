@@ -1,0 +1,4 @@
+Bufotes.gdb/
+outputs/
+*.lock
+*.xml
